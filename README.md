@@ -26,3 +26,4 @@ A collection of free, online, browser games I enjoy wasting my time playing.
 ## Miscellaneous
 * [Suika](https://suikagame.com/) - Stack fruit in a box and merge like friuts.
 * [2048](https://play2048.co/) -  slide numbered tiles on a grid to combine them to create a tile with the number 2048
+* [Krillion Unlimited Practice Mode](https://minigamedaily.com/krillion-unlimited) - 25-second rarity-scoring trivia trainer on MiniGameDaily where obscure valid answers outscore obvious picks (free, zero-login).
