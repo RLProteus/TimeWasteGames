@@ -26,3 +26,7 @@ A collection of free, online, browser games I enjoy wasting my time playing.
 ## Miscellaneous
 * [Suika](https://suikagame.com/) - Stack fruit in a box and merge like friuts.
 * [2048](https://play2048.co/) -  slide numbered tiles on a grid to combine them to create a tile with the number 2048
+* [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Free physics bridge-building sim with timber, rope, iron, and steel, stress colours, slow-motion break replays, 60 levels on 5 railway lines, daily level, sandbox, and editor.
+* [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - Free arena brawler where you only move while a chained iron ball swings itself across 26 cards, 8 waves plus the Scarecrow King, and 10 nights.
+* [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - Free space survivor-like roguelite where orbiting worlds whip around as weapons and fire alignment beams across 5 epochs, 5 bosses, daily runs, and endless mode.
+* [Warship Workshop](https://antgames.ai/play/warship-workshop/) - Free 3D warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls in 6 classes, AUTO DESIGN, and a 1,000-place ladder.
